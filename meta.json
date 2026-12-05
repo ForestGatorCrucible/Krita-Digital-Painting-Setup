@@ -1,0 +1,21 @@
+{
+  "repo": "krita-digital-painting-setup",
+  "product": "Krita Digital Painting",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "krita-digital-painting",
+    "krita-digital-painting-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Krita Digital Painting Setup"
+}
